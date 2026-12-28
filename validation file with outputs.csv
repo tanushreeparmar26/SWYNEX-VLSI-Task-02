@@ -1,0 +1,4 @@
+﻿test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,All 16 test cases passed,"16 PASS, 0 FAIL",PASS,Task02_Waveform_Evidence.png
+T02,Missing or empty input,Missing input should be detected,ISBLANK(D2) returned TRUE,PASS,ISBLANK(D2)=TRUE.png
+T03,Constraint violation,Invalid value 2 should be flagged,C01 testbench check detected value 2,PASS,console_output.png
